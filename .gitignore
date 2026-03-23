@@ -1,0 +1,17 @@
+# Ignore original photo folders (too heavy, not needed for deploy)
+Fotos 2021/
+Fotos 2026/
+Fotos Mercado Libre/
+
+# Ignore spreadsheets and other non-web files
+*.xlsx
+*.zip
+*.MOV
+*.MP4
+*.mov
+*.mp4
+
+# System files
+.DS_Store
+Thumbs.db
+.claude/
